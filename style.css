@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    box-sizing: border-box;
+}
+body{
+    background-color: #dbeafe;
+}
+.nav-bar{
+    height: 60px;
+    background-color: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.nav-bar:hover{
+    border: 2px solid #1e40af;
+}
+.heading{
+    color:black;
+    font-size: 30px;
+    font-weight: 100;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.heading1{
+    color:black;
+    font-size: 15px;
+    font-weight: 50;
+    display: flex;
+    align-items: center;
+
+}
+.but1{
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 25px;
+    padding: 12px 24px;
+    width: fit-content;
+}
+.but1:hover{
+    border: 2px solid #1e40af;
+
+}
+.hero{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 100px;
+}
+.home{
+    display: flex;
+    padding: 100px;
+    flex-direction: column;
+    gap: 20px;
+
+}
+.image{
+    background-image: url("profile.jpg");
+    background-size: cover;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    display: flex;
+}
+.about{
+    padding:100px;
+    gap:20px;
+    display: flex;
+    flex-direction: column;
+
+}
+.ab1{
+    color:black;
+    font-size: 30px;
+    font-weight: 100;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.para{
+    color: black;
+    font-size: 15px;
+    font-weight: 50;
+    display: flex;
+    flex-direction: column;
+
+}
+.skills{
+    padding:100px;
+    gap:20px;
+    display: flex;
+    flex-direction: column;
+
+}
+.skills button{
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 25px;
+    padding: 12px 24px;
+    width: fit-content;
+}
+.skills button:hover{
+     border: 2px solid #1e40af;
+
+}
+.p1{
+     padding:100px;
+    gap:20px;
+    display: flex;
+    flex-direction: column;
+}
+.project h6{
+    color:#f97316;
+    font-size: 20px;
+    font-weight: 100;
+}
+.project h6:hover{
+    border: 2px solid #f96916;
+    width:fit-content;
+
+}
+.project p{
+    color: #ea580c;
+    font-size: 15px;
+    font-weight: 50;
+
+}
+.contact{
+     padding:100px;
+    gap:20px;
+    display: flex;
+    flex-direction: column;
+}
+.contact label{
+    color: black;
+    font-size: 20px;
+    font-weight: 100;
+}
+.contact input{
+    width: fit-content;
+    color: black;
+    font-size: 15px;
+    font-weight:50;
+}
